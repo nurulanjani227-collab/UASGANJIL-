@@ -1,0 +1,119 @@
+h1 {
+  background-color: #FDC9FF;
+  color: #fff;
+  text-align: center;
+}
+
+a {
+  color: #40C52E;
+}
+
+body {
+  background-color: #CCDDDD;
+  margin: 0;
+  padding: 15px;
+
+}
+
+
+div.kartu-profil {
+  background-color: #FFD8FF;
+  width: 280px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(164, 165, 248, 1);
+  text-align: center;
+}
+
+div.kartu-profil img {
+  border-radius: 50%;
+  border: 3px solid #98F0FF;
+}
+
+.navigasi {
+  background-color: #FDC9FF;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.navigasi a {
+  text-decoration: none;
+}
+
+.navigasi .aktif {
+  font-weight: bold;
+  color: #2DA8E4;
+}
+
+div.kartu-kontak {
+  background-color: #FFD6F9;
+  text-align: center;
+  width: 80%;
+  margin: 0 auto;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.tombol-medsos {
+  display: block;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  margin: 8px;
+  border-radius: 15px;
+  color: #000;
+  font-weight: bold;
+}
+
+.wa {
+  background-color: #03FEF3;
+}
+
+.github {
+  background-color: #dddddd;
+}
+
+.galeri-container {
+  text-align: center;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.galeri-item {
+  width: 50%;
+  max-width: 180px;
+  display: inline-block;
+  margin: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #BAE8FF;
+  vertical-align: top;
+}
+
+.galeri-item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.galeri-item p {
+  padding: 0px;
+  line-height: 1.2;
+}
+
+#input-makanan {
+  width: 4em;
+  padding: 5px;
+  text-align: center;
+}
+
+button {
+  background-color: #FDC9FF;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 0;
+  font-weight: bold;
+  margin: 5px;
+}

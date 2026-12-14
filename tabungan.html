@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mini game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navigasi">
+    <a href="index.html">beranda</a> |
+    <a href="kontak.html">kontak</a> |
+    <a href="produk.html">produk</a> |
+    <a href="tabungan.html" class="aktif">tabungan</a> |
+  </nav>
+
+  <h1>mini game</h1>
+
+  <!-- area game -->
+  <div class="kartu-profil">
+    <img id="foto-kucing" src="gambar/coin.jpg" alt="kucing" width="100">
+    <h2 id="status-kucing">kucing kurus😺</h2>
+    <p>porsi makan: <b id="teks-porsi">0</b></p>
+
+    <p>
+      <input type="number" id="input-makanan" value="1">
+      <button onclick="beriMakan()">➕ tabung</button>
+    </p>
+
+    <p>
+      <button onclick="tarikTabungan()">➖ tarik</button>
+    </p>
+
+    <p>
+      <button onclick="resetTabungan()">🔄 reset tabungan</button>
+    </p>
+  </div>
+
+  <!-- hubungkan ke file javascript terpisah -->
+  <script src="minigame.js"></script>
+</body>
+
+</html>
