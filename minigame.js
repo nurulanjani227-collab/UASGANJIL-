@@ -8,19 +8,15 @@ let suaraMain = new Audio("gambar/tarik.mp3");
 let suaraReset = new Audio("gambar/reset.mp3");
 
 function beriMakan() {
-  // efek suara makan
   suaraMakan.currentTime = 0;
   suaraMakan.play();
 
-  // 1. ambil teks dari input angka
-  let teksInput = document.getElementById('input-makanan').value;
-  // 2. ubah string menjadi angka
+  // 1. ambil teks dari input angka - UDAH DIBENERIN JADI input-koin
+  let teksInput = document.getElementById('input-koin').value;
   let jumlahMakanan = Number(teksInput);
-  // 3. kalau kosong / bukan angka, anggap 1
   if (isNaN(jumlahMakanan) || jumlahMakanan <= 0) {
     jumlahMakanan = 1;
   }
-  // 4. operasi penjumlahan angka
   porsi = porsi + jumlahMakanan;
 
   updateTampilan();
@@ -28,42 +24,42 @@ function beriMakan() {
 
 // fungsi untuk memperbarui tampilan html
 function updateTampilan() {
-  // update angka porsi makan
-  document.getElementById('teks-porsi').innerText = porsi;
+  // update angka porsi DAN Rp - DITAMBAHIN LAGI teks-porsi NYA
+  document.getElementById('teks-porsi').innerText = "Porsi: " + porsi;
+  document.getElementById('teks-rp').innerText = "Rp : " + porsi;
 
   if (porsi >= 20) {
-    // tabungan sultan - kantong duit
     document.getElementById('foto-kucing').src = "gambar/kantong.jpg";
     document.getElementById('status-kucing').innerText = "tabungan sultan 💰";
   } else if (porsi >= 10) {
-    // tabungan naik level - diamond
     document.getElementById('foto-kucing').src = "gambar/diamond.jpg";
     document.getElementById('status-kucing').innerText = "tabungan naik level 💎";
   } else {
-    // tabungan pemula - koin
     document.getElementById('foto-kucing').src = "gambar/coin.jpg";
-    document.getElementById('-kucing').innerText = "koin 🪙";
+    document.getElementById('status-kucing').innerText = "koin 🪙";
   }
 }
 
 function tarikTabungan() {
-  // efek suara main
   suaraMain.currentTime = 0;
   suaraMain.play();
 
-  // mengurangi porsi 1, jangan sampai negatif
-  if (porsi > 0) {
-    porsi = porsi - 1;
+  let teksInput = document.getElementById('input-koin').value;
+  let jumlahMakanan = Number(teksInput);
+  if (isNaN(jumlahMakanan) || jumlahMakanan <= 0) {
+    jumlahMakanan = 1;
   }
+  porsi = porsi - jumlahMakanan;
+
+  // INI YANG DIBENERIN, } nya pindah ke bawah
   updateTampilan();
 }
 
 function resetTabungan() {
-  // efek suara reset
   suaraReset.currentTime = 0;
   suaraReset.play();
 
   porsi = 0;
-  document.getElementById('input-makanan').value = 1;
+  document.getElementById('input-koin').value = 1;
   updateTampilan();
 }
